@@ -1,0 +1,8 @@
+build:
+  base-paths: [src/src]
+test:
+  base-paths: [src/src]
+list:
+  base-paths: [src/src]
+graph:
+  base-paths: [src/src]

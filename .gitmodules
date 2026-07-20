@@ -1,0 +1,36 @@
+[submodule "src/erl_cmake_tools"]
+	path = src/erl_cmake_tools
+	url = https://github.com/ExistentialRobotics/erl_cmake_tools.git
+[submodule "src/erl_common"]
+	path = src/erl_common
+	url = https://github.com/ExistentialRobotics/erl_common.git
+[submodule "src/erl_common_ros"]
+	path = src/erl_common_ros
+	url = https://github.com/ExistentialRobotics/erl_common_ros.git
+[submodule "src/erl_covariance"]
+	path = src/erl_covariance
+	url = https://github.com/ExistentialRobotics/erl_covariance.git
+[submodule "src/erl_gaussian_process"]
+	path = src/erl_gaussian_process
+	url = https://github.com/ExistentialRobotics/erl_gaussian_process.git
+[submodule "src/erl_geometry"]
+	path = src/erl_geometry
+	url = https://github.com/ExistentialRobotics/erl_geometry.git
+[submodule "src/erl_geometry_msgs"]
+	path = src/erl_geometry_msgs
+	url = https://github.com/ExistentialRobotics/erl_geometry_msgs.git
+[submodule "src/erl_geometry_ros"]
+	path = src/erl_geometry_ros
+	url = https://github.com/ExistentialRobotics/erl_geometry_ros.git
+[submodule "src/erl_geometry_rviz_plugin"]
+	path = src/erl_geometry_rviz_plugin
+	url = https://github.com/ExistentialRobotics/erl_geometry_rviz_plugin.git
+[submodule "src/erl_gp_sdf"]
+	path = src/erl_gp_sdf
+	url = https://github.com/ExistentialRobotics/erl_gp_sdf.git
+[submodule "src/erl_gp_sdf_msgs"]
+	path = src/erl_gp_sdf_msgs
+	url = https://github.com/ExistentialRobotics/erl_gp_sdf_msgs.git
+[submodule "src/erl_gp_sdf_ros"]
+	path = src/erl_gp_sdf_ros
+	url = https://github.com/ExistentialRobotics/erl_gp_sdf_ros.git

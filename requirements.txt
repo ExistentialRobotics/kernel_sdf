@@ -1,0 +1,21 @@
+# Python dependencies for the Kernel-SDF (non-ROS) workspace.
+#
+# These are the third-party packages required to build and run the erl_*
+# Python packages under src/. Install them FIRST (torch/open3d must be present
+# before the erl_* packages are built, because their setup.py locates libtorch
+# via the installed torch), then build the erl_* packages with
+# --no-build-isolation (see README.md, "Option 3 — Python package").
+#
+#   pip install -r requirements.txt
+
+# --- build backend ---
+setuptools
+wheel
+
+# --- core runtime dependencies ---
+numpy
+torch>=2.7          # provides libtorch used by erl_geometry / erl_gaussian_process
+open3d
+vedo
+ruamel.yaml
+tqdm
