@@ -4,3 +4,5 @@ build
 Pipfile
 Pipfile.lock
 TODO.md
+logs
+.DS_Store
