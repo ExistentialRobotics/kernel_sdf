@@ -100,6 +100,7 @@ Setup scripts install all system dependencies for the **core (non-ROS)** workspa
 ```bash
 bash scripts/setup_ubuntu_22.04.bash   # or setup_ubuntu_20.04 / 24.04 / 26.04
 bash scripts/setup_archlinux.bash      # Arch Linux
+bash scripts/setup_macos.bash          # macOS (Homebrew; Apple Silicon or Intel)
 ```
 
 ROS packages additionally require a ROS distribution (Noetic / Humble / Jazzy) installed separately.
