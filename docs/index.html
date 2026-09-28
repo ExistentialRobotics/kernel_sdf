@@ -175,14 +175,14 @@
                                     </a>
                                 </span>
                                 <!-- Video Link. -->
-                                <!-- <span class="link-block">
-                                    <a href="#" class="external-link button is-normal is-rounded is-dark">
+                                <span class="link-block">
+                                    <a href="#videos" class="external-link button is-normal is-rounded is-dark">
                                         <span class="icon">
                                             <i class="fas fa-video"></i>
                                         </span>
                                         <span>Video</span>
                                     </a>
-                                </span> -->
+                                </span>
                             </div>
 
                         </div>
@@ -225,6 +225,36 @@
                     methods while maintaining real-time performance, making it suitable for robotics tasks requiring
                     reliable uncertainty-aware geometry.</strong>
             </div>
+        </div>
+    </section>
+
+    <section class="section" id="videos">
+        <h2 class="title is-3 has-text-centered">Video Demos</h2>
+
+        <div class="container is-max-desktop">
+            <h3 class="title is-4">Real-World Outdoor Mapping at Large Scale</h3>
+            <div class="video-frame">
+                <video controls autoplay muted loop playsinline preload="auto"
+                    poster="static/videos/dcist_color_vs_var_2x.jpg"
+                    src="static/videos/dcist_color_vs_var_2x.mp4"></video>
+            </div>
+            <p class="has-text-centered is-size-6">
+                Online <strong>Kernel-SDF</strong> mapping of a large outdoor scene. Left: reconstructed mesh
+                colored by RGB. Right: mesh colored by the estimated SDF variance (blue: low, red: high).
+            </p>
+        </div>
+
+        <div class="container is-max-desktop" style="margin-top: 2rem;">
+            <h3 class="title is-4">Newer College Dataset</h3>
+            <div class="video-frame">
+                <video controls autoplay muted loop playsinline preload="auto"
+                    poster="static/videos/newer_college_16x.jpg"
+                    src="static/videos/newer_college_16x.mp4"></video>
+            </div>
+            <p class="has-text-centered is-size-6">
+                Online <strong>Kernel-SDF</strong> mapping on the Newer College dataset with ROS: incoming
+                LiDAR point clouds and a slice of the predicted SDF around the robot.
+            </p>
         </div>
     </section>
 
